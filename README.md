@@ -1,5 +1,9 @@
 ## Hi there 👋
 
+Mostly used for research-related repositories.
+
+⚠️ Alt account. Do not eat.
+
 <!--
 **N0IdeaL/N0IdeaL** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
